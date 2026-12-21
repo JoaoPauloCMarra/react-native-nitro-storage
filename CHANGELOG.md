@@ -6,6 +6,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 Breaking changes are always listed first in each release section.
 
+## [0.17.4] - 2026-12-21
+
+### Breaking changes
+
+- None.
+
+### Changed
+
+- No library code changed. The JavaScript, TypeScript declarations, C++, Swift, Objective-C, Kotlin and generated Nitro bindings in the package are identical to 0.17.3. Peer dependency ranges are unchanged.
+- Updated the development and example dependency baseline: Expo SDK 58.1.4 (`expo` was 58.1.0), React Native 0.88.2 (was 0.88.1), `expo-router` 58.1, `react-native-screens` 4.31, `react-native-worklets` 0.13.3, and patch or minor updates of the matching Babel and Jest presets, `react-native-builder-bob`, `@testing-library/react-native`, `test-renderer`, ESLint, `@swc/core`, `rimraf` and type packages.
+- The example app's `LabLink` passes one flattened style object to its `Pressable` instead of a style array.
+
+### Compatibility
+
+- Tested with Expo SDK 58.1.4 (React Native 0.88.2, React 19.3.0, Nitro Modules 0.37.2).
+
 ## [0.17.3] - 2026-11-26
 
 ### Breaking changes
