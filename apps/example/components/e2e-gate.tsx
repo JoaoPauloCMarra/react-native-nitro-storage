@@ -1,4 +1,4 @@
-import { Pressable, Text } from "react-native";
+import { Pressable, StyleSheet, Text } from "react-native";
 import { Link, type Href } from "expo-router";
 import { styles } from "./shared";
 
@@ -25,10 +25,10 @@ export function LabLink({
         testID={testID}
         accessibilityRole="link"
         accessibilityLabel={accessibilityLabel}
-        style={[
+        style={StyleSheet.flatten([
           subtle ? styles.labLinkSubtle : styles.labLink,
           first && styles.labLinkSubtleFirst,
-        ]}
+        ])}
       >
         <Text style={subtle ? styles.labLinkSubtleText : styles.labLinkText}>
           {label}
