@@ -45,10 +45,13 @@ export function KeychainLifecycleProbe() {
   const [protectedDataCalls, setProtectedDataCalls] = useState(0);
 
   useEffect(() => {
-    return storage.onProtectedDataAvailable(() => {
+    const unsubscribe = storage.onProtectedDataAvailable(() => {
       setProtectedData(storage.isProtectedDataAvailable());
       setProtectedDataCalls((count) => count + 1);
     });
+    // The listener does not replay a change made before it subscribed.
+    setProtectedData(storage.isProtectedDataAvailable());
+    return unsubscribe;
   }, []);
 
   useEffect(() => {
